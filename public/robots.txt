@@ -1,0 +1,19 @@
+# robots.txt for CELIXA Travels
+# https://www.celixatravels.lk
+
+User-agent: *
+Allow: /
+Allow: /destinations
+Allow: /inquiry
+
+# Disallow internal/auth routes
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+
+# Crawl delay
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://www.celixatravels.lk/sitemap.xml

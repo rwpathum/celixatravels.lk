@@ -1,0 +1,92 @@
+{
+  "name": "Destination",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "tagline": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "hero_image": {
+      "type": "string"
+    },
+    "gallery_images": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "best_season": {
+      "type": "string"
+    },
+    "weather": {
+      "type": "string"
+    },
+    "main_attractions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "travel_tips": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "nearby_airport": {
+      "type": "string"
+    },
+    "safety_info": {
+      "type": "string"
+    },
+    "suggested_itinerary": {
+      "type": "string"
+    },
+    "luxury_hotels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "rating": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "region": {
+      "type": "string",
+      "enum": [
+        "Heritage & Culture",
+        "Wildlife & Safari",
+        "Marine & Coastal",
+        "Hill Country & Scenic",
+        "Whale & Dolphin Watching",
+        "Northern Sri Lanka"
+      ]
+    },
+    "card_image": {
+      "type": "string"
+    },
+    "order": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "name",
+    "slug"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "name": "Inquiry",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "whatsapp": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "destination": {
+      "type": "string"
+    },
+    "travel_dates": {
+      "type": "string"
+    },
+    "adults": {
+      "type": "number"
+    },
+    "children": {
+      "type": "number"
+    },
+    "child_ages": {
+      "type": "string"
+    },
+    "travel_style": {
+      "type": "string"
+    },
+    "travel_category": {
+      "type": "string"
+    },
+    "budget": {
+      "type": "string"
+    },
+    "currency": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "New",
+        "Contacted",
+        "In Progress",
+        "Booked",
+        "Closed"
+      ],
+      "default": "New"
+    },
+    "source": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "full_name",
+    "email"
+  ]
+}
