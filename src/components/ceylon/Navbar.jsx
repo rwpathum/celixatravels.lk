@@ -58,12 +58,6 @@ export default function Navbar() {
 
             {/* CTA & Mobile Nav */}
             <div className="flex items-center gap-3 sm:gap-4 lg:gap-6">
-              <Link
-                to="/inquiry"
-                className="hidden lg:inline-flex items-center px-6 py-2.5 border border-[#D4AF37] text-gold text-xs font-semibold tracking-ultra-wide uppercase hover:bg-[#D4AF37] hover:text-[#0B0B0B] transition-all duration-500 shadow-[0_0_0_0_rgba(212,175,55,0)] hover:shadow-[0_0_20px_rgba(212,175,55,0.3)]">
-                
-                Plan My Journey
-              </Link>
               
               {/* Mobile Nav Buttons */}
               <div className="flex lg:hidden items-center gap-3 sm:gap-4">
